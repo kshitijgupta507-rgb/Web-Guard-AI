@@ -1,0 +1,5 @@
+scikit-learn
+spacy
+pytest
+google-genai>=2.25.0
+joblib

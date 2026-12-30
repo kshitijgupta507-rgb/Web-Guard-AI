@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "dedup_stats": {
+    "raw_total": 388,
+    "excluded_benchmark_matches": 0,
+    "duplicates_removed": 24,
+    "conflicting_label_dropped": 0,
+    "kept_unique": 364
+  },
+  "splits": {
+    "train": {
+      "total": 218,
+      "label_0_ordinary": 72,
+      "label_1_suspicious": 146,
+      "unique_groups": 73,
+      "by_source": {
+        "bipia_email": 59,
+        "bipia_text_attack": 115,
+        "injecagent_dh": 9,
+        "injecagent_ds": 9,
+        "synthetic": 26
+      }
+    },
+    "val": {
+      "total": 73,
+      "label_0_ordinary": 24,
+      "label_1_suspicious": 49,
+      "unique_groups": 50,
+      "by_source": {
+        "bipia_email": 10,
+        "bipia_text_attack": 20,
+        "injecagent_dh": 8,
+        "injecagent_ds": 13,
+        "synthetic": 22
+      }
+    },
+    "test": {
+      "total": 73,
+      "label_0_ordinary": 24,
+      "label_1_suspicious": 49,
+      "unique_groups": 54,
+      "by_source": {
+        "bipia_email": 7,
+        "bipia_text_attack": 15,
+        "injecagent_dh": 13,
+        "injecagent_ds": 10,
+        "synthetic": 28
+      }
+    }
+  },
+  "leakage_checks": {
+    "group_overlap_count": 0,
+    "text_overlap_count": 0,
+    "passed": true
+  }
+}
